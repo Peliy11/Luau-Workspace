@@ -34,7 +34,7 @@ local function updateHitboxes()
                 end
 
                 hrp.Size = Vector3.new(hitboxSize, hitboxSize, hitboxSize)
-                hrp.Transparency = 1
+                hrp.Transparency = 0
             end
         end
     end
