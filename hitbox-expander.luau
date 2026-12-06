@@ -64,4 +64,5 @@ return {
     setEnabled = function(v) hitboxEnabled = v end,
     isLoopStarted = function() return hitboxLoopStarted end,
     setLoopStarted = function(v) hitboxLoopStarted = v end,
+    clearSaved = function() hitbox_original_properties = {} end,
 }
